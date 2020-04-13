@@ -1,5 +1,5 @@
-#Source Code Comment Documentation Generator
-#Project functionality
+# Source Code Comment Documentation Generator
+# Project functionality
 This program handles the source file and compiles documentation on existing comments.
 
 Supported languages:
@@ -25,6 +25,6 @@ The program checks for nested comments. When they are present, the application t
 
 The program is developed on C (std 99).
 
-#Input format
+# Input format
 A text file containing one or more strings indicating the path to the file.
 
