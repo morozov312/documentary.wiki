@@ -1,4 +1,4 @@
-# Source Code Comment Documentation Generator
+# Source Code Comments Documentation Generator
 # Project functionality
 This program handles the source file and compiles documentation on existing comments.
 
