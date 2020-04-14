@@ -14,7 +14,7 @@ If there are only one-line comments, a note is added that the documentation is n
 
 If there are no comments at all or when trying to compose documentation based on a file with an unsupported format, an html page is not created, the program terminates with an error message.
 
-The application remembers the text of the comment and the block when it comes after the comment, or is on the same line as the comment _(for single-line comments)_, after which it is written to the html document. The same blocks when grouped, after which we get information about which ones are used in the document:
+The application remembers the text of the comment and the code block it comes after the comment, or is on the same line as the comment _(for single-line comments)_, after which it is written to the html document. The same blocks when grouped, after which we get information about which ones are used in the document:
 1. Libraries
 2. Constants, global variables
 3. Functions and Procedures
